@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+# Generated Spark data
+storage/
+# Temporary streaming batches
+data/streaming_input/
+# Log files
+logs/*.log
+# Spark and Hadoop checksum files
+*.crc

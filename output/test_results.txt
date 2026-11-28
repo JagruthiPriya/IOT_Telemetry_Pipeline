@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /mnt/c/Users/JagruthiPriyaKallepa/Desktop/Use cases/IOT_Telemetry_Processing/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/JagruthiPriyaKallepa/Desktop/Use cases/IOT_Telemetry_Processing
+collecting ... collected 10 items
+
+tests/test_pipeline.py::test_bronze_record_count PASSED                  [ 10%]
+tests/test_pipeline.py::test_silver_valid_record_count PASSED            [ 20%]
+tests/test_pipeline.py::test_silver_rejected_record_count PASSED         [ 30%]
+tests/test_pipeline.py::test_no_duplicate_event_ids_in_silver PASSED     [ 40%]
+tests/test_pipeline.py::test_no_negative_energy_in_silver PASSED         [ 50%]
+tests/test_pipeline.py::test_gold_hourly_record_count PASSED             [ 60%]
+tests/test_pipeline.py::test_gold_has_required_columns PASSED            [ 70%]
+tests/test_pipeline.py::test_anomaly_detection PASSED                    [ 80%]
+tests/test_pipeline.py::test_anomaly_threshold PASSED                    [ 90%]
+tests/test_pipeline.py::test_bronze_to_silver_record_reconciliation PASSED [100%]
+
+============================= 10 passed in 25.91s ==============================

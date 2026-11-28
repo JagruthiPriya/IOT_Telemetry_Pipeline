@@ -1,0 +1,2 @@
+event_id,device_id,building_id,event_time,energy_kwh,severity,anomaly_reason,detected_at
+EVT_ANOMALY,DEV003,BLD001,2026-11-28T03:50:00.000Z,15.0,CRITICAL,Energy consumption exceeded threshold,2026-11-28T04:56:23.681Z
